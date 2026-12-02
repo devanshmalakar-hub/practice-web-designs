@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python book_record.py)",
+      "Bash(g++ book_record.cpp -o book_record)",
+      "Bash(./book_record)"
+    ]
+  }
+}

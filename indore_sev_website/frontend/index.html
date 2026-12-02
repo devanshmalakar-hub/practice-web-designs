@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indori Sev - Authentic Savory Snacks from the Heart of India</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Floating Packet Elements -->
+    <div class="floating-packet packet1"><i class="fas fa-utensils"></i></div>
+    <div class="floating-packet packet2"><i class="fas fa-utensils"></i></div>
+    <div class="floating-packet packet3"><i class="fas fa-utensils"></i></div>
+    <div class="floating-packet packet4"><i class="fas fa-utensils"></i></div>
+
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Indori <span>Sev</span></h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#order" class="nav-link">Order Now</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in-up">Authentic Indore Sev</h1>
+                <h2 class="fade-in-up delay-1">Handcrafted Savory Snacks</h2>
+                <p class="fade-in-up delay-2">Experience the rich flavors of traditional Indori cuisine, crafted with love and premium ingredients</p>
+                <div class="cta-buttons">
+                    <a href="#order" class="btn-primary fade-in-up delay-3">Order Now</a>
+                    <a href="#products" class="btn-secondary fade-in-up delay-4">View Products</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-right delay-2">
+                <div class="rotating-packet">
+                    <img src="https://www.indiansnackhouse.com/cdn/shop/files/84.png?v=1791544612&width=1445" alt="Indore Sev" class="hero-img">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down" id="scrollDown">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <h2>Traditional Recipe, Modern Taste</h2>
+                    <p>From the bustling streets of Indore, our Sev has been a beloved tradition for generations. Each batch is prepared using time-honored recipes passed down through families, using only the finest natural ingredients.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Years of Tradition</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10K+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Pure Ingredients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in delay-1">
+                    <img src="https://www.indiansnackhouse.com/cdn/shop/files/84.png?v=1791544612&width=1445" alt="Traditional Sev Preparation" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-container">
+            <div class="section-title fade-in">
+                <h2>Our Signature Products</h2>
+                <p class="section-subtitle">Handcrafted with traditional recipes and premium ingredients</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card fade-in-up">
+                    <div class="product-badge">Best Seller</div>
+                    <div class="product-img">
+                        <img src="https://www.indiansnackhouse.com/cdn/shop/files/84.png?v=1791544612&width=1445" alt="Traditional Sev" class="product-img-real">
+                    </div>
+                    <h3>Traditional Sev</h3>
+                    <p class="price">₹120 / 100g</p>
+                    <p class="description">Classic golden sev made from premium gram flour, perfect with chai</p>
+                    <button class="add-to-cart" onclick="orderModal.show('Traditional Sev')">Order Now</button>
+                </div>
+                <div class="product-card fade-in-up delay-1">
+                    <div class="product-badge">Spicy</div>
+                    <div class="product-img">
+                        <img src="https://www.indiansnackhouse.com/cdn/shop/files/84.png?v=1791544612&width=1445" alt="Spicy Masala Sev" class="product-img-real">
+                    </div>
+                    <h3>Spicy Masala Sev</h3>
+                    <p class="price">₹150 / 100g</p>
+                    <p class="description">Fiery red chili and aromatic spices for an extra kick</p>
+                    <button class="add-to-cart" onclick="orderModal.show('Spicy Masala Sev')">Order Now</button>
+                </div>
+                <div class="product-card fade-in-up delay-2">
+                    <div class="product-badge">Healthy</div>
+                    <div class="product-img">
+                        <img src="https://www.indiansnackhouse.com/cdn/shop/files/84.png?v=1791544612&width=1445" alt="Multigrain Sev" class="product-img-real">
+                    </div>
+                    <h3>Multigrain Sev</h3>
+                    <p class="price">₹180 / 100g</p>
+                    <p class="description">Protein-rich blend of millets and gram flour, guilt-free snacking</p>
+                    <button class="add-to-cart" onclick="orderModal.show('Multigrain Sev')">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="section-container">
+            <div class="section-title fade-in">
+                <h2>What Our Customers Say</h2>
+                <p class="section-subtitle">Trusted by food lovers across India</p>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-item fade-in">
+                    <div class="testimonial-content">
+                        <p>"Best Sev I've ever tasted! The flavor is authentic and the crunch is perfect. Indore Sev brings my childhood memories to every bite."</p>
+                        <div class="testimonial-author">
+                            <span>— Priya M., Mumbai</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-item fade-in delay-1">
+                    <div class="testimonial-content">
+                        <p>"Ordered for my brother's wedding reception - everyone loved it! The packaging is excellent and freshness is guaranteed."</p>
+                        <div class="testimonial-author">
+                            <span>— Rajesh K., Delhi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-item fade-in delay-2">
+                    <div class="testimonial-content">
+                        <p>"As someone from Indore, I can say this is the real deal! It tastes exactly like the street vendors used to sell. Excellent quality."</p>
+                        <div class="testimonial-author">
+                            <span>— Amit S., Indore</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="order">
+        <div class="section-container">
+            <div class="section-title fade-in">
+                <h2>Order Your Favorite Sev</h2>
+                <p class="section-subtitle">Freshly prepared and delivered to your doorstep</p>
+            </div>
+            <div class="order-form-container fade-in">
+                <form id="orderForm" class="order-form">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Your Full Name" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" name="phone" placeholder="Phone Number" required>
+                        <input type="text" name="city" placeholder="City" required>
+                    </div>
+                    <select name="product" required>
+                        <option value="" disabled selected>Select Your Favorite Sev</option>
+                        <option value="Traditional Sev">Traditional Sev</option>
+                        <option value="Spicy Masala Sev">Spicy Masala Sev</option>
+                        <option value="Multigrain Sev">Multigrain Sev</option>
+                        <option value="Mixed Variety Pack">Mixed Variety Pack</option>
+                    </select>
+                    <input type="number" name="quantity" placeholder="Quantity (grams)" min="50" value="100" required>
+                    <textarea name="message" placeholder="Any special message or delivery instructions..." rows="3"></textarea>
+                    <button type="submit" class="btn-primary submit-btn">Place Order</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-title fade-in">
+                <h2>Contact Us</h2>
+                <p class="section-subtitle">We'd love to hear from you!</p>
+            </div>
+            <div class="contact-container fade-in">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Food Street, Indore<br>Madhya Pradesh, India - 452001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@indoresev.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <input type="tel" name="phone" placeholder="Your Phone">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h1>Indore <span>Sev</span></h1>
+                <p>Premium traditional savory snacks crafted with love.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#order">Order</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Indore Sev. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
